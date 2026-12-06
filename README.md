@@ -10,6 +10,7 @@ My competitive programming solutions, work in progress, and practice templates i
 | `usaco/` | USACO practice, including the `speeding/` sample files |
 | `leetcode/` | LeetCode solutions and generated problem stubs |
 | `atcoder/` | AtCoder practice |
+| `hackerearth/` | HackerEarth practice |
 | `practice/` | General exercises and experiments |
 | `practice/drafts/` | Older, distinct drafts retained alongside newer versions |
 | `practice/starters/io/` | Input/output templates and sample inputs; see its README |
