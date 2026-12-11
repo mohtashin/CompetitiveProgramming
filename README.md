@@ -18,6 +18,39 @@ My competitive programming solutions, work in progress, and practice templates i
 
 Some files are unfinished drafts or empty problem stubs. Their presence does not indicate an accepted solution.
 
+## Solution index
+
+### AtCoder
+
+| Problem | Topic | Source |
+| --- | --- | --- |
+| [ABC241 B. Pasta](https://atcoder.jp/contests/abc241/tasks/abc241_b) | Frequency counting | [C++](atcoder/Pasta.cpp) |
+| [ABC244 B. Go Straight and Turn Right](https://atcoder.jp/contests/abc244/tasks/abc244_b) | Simulation | [C++](atcoder/Go_Straight_and_Turn_Right.cpp) |
+
+### Codeforces
+
+| Problem | Topic | Source |
+| --- | --- | --- |
+| [263A. Beautiful Matrix](https://codeforces.com/problemset/problem/263/A) | Grid traversal | [C++](codeforces/cpp/A_Beautiful_Matrix.cpp) |
+| [490A. Team Olympiad](https://codeforces.com/problemset/problem/490/A) | Greedy grouping | [C++](codeforces/cpp/A_Team_Olympiad.cpp) |
+| [808A. Lucky Year](https://codeforces.com/problemset/problem/808/A) | Place value | [C++](codeforces/cpp/A_Lucky_Year.cpp) |
+| [1030A. In Search of an Easy Problem](https://codeforces.com/problemset/problem/1030/A) | Input scanning | [C++](codeforces/cpp/A_In_Search_of_an_Easy_Problem.cpp) |
+| [Assiut Sheet 2 C. Even, Odd, Positive and Negative](https://codeforces.com/group/MWSDmqGsZm/contest/219432/problem/C) | Counting | [C++](codeforces/cpp/C_Even_Odd_Positive_and_Negative.cpp) |
+| [Assiut Sheet 2 H. One Prime](https://codeforces.com/group/MWSDmqGsZm/contest/219432/problem/H) | Primality | [C++](codeforces/cpp/H_One_Prime.cpp) |
+| [Assiut Sheet 2 K. Divisors](https://codeforces.com/group/MWSDmqGsZm/contest/219432/problem/K) | Divisibility | [C++](codeforces/cpp/K_Divisors.cpp) |
+| [Assiut Sheet 3 O. Fibonacci](https://codeforces.com/group/MWSDmqGsZm/contest/219774/problem/O) | Iterative recurrence | [C++](codeforces/cpp/O_Fibonacci.cpp) |
+
+### HackerEarth
+
+| Problem | Topic | Source |
+| --- | --- | --- |
+| Pattern | Pattern printing | [C++](hackerearth/Pattern.cpp) |
+
+### Drafts
+
+- AtCoder: [earlier Pasta draft](atcoder/drafts/Pasta.cpp)
+- Codeforces: [Politics](codeforces/cpp/A_Politics.cpp)
+
 ## Running locally
 
 Python example:

@@ -13,9 +13,14 @@ __pycache__/
 # Local editor, test-runner, and operating system state
 .cph/
 .vscode/
+.idea/
 .clangd
 .ropeproject/
 .DS_Store
+
+# Temporary files
+*.tmp
+*.swp
 
 # Local environment and credentials
 .env
