@@ -11,6 +11,7 @@ My competitive programming solutions, work in progress, and practice templates i
 | `leetcode/` | LeetCode solutions and generated problem stubs |
 | `atcoder/` | AtCoder practice |
 | `hackerearth/` | HackerEarth practice |
+| `hackerrank/` | HackerRank practice and drafts |
 | `practice/` | General exercises and experiments |
 | `practice/drafts/` | Older, distinct drafts retained alongside newer versions |
 | `practice/starters/io/` | Input/output templates and sample inputs; see its README |
@@ -25,6 +26,7 @@ Some files are unfinished drafts or empty problem stubs. Their presence does not
 | Problem | Topic | Source |
 | --- | --- | --- |
 | [ABC241 B. Pasta](https://atcoder.jp/contests/abc241/tasks/abc241_b) | Frequency counting | [C++](atcoder/Pasta.cpp) |
+| [ABC242 B. Minimize Ordering](https://atcoder.jp/contests/abc242/tasks/abc242_b) | String sorting | [C++](atcoder/Minimize_Ordering.cpp) |
 | [ABC244 B. Go Straight and Turn Right](https://atcoder.jp/contests/abc244/tasks/abc244_b) | Simulation | [C++](atcoder/Go_Straight_and_Turn_Right.cpp) |
 
 ### Codeforces
@@ -33,8 +35,10 @@ Some files are unfinished drafts or empty problem stubs. Their presence does not
 | --- | --- | --- |
 | [263A. Beautiful Matrix](https://codeforces.com/problemset/problem/263/A) | Grid traversal | [C++](codeforces/cpp/A_Beautiful_Matrix.cpp) |
 | [490A. Team Olympiad](https://codeforces.com/problemset/problem/490/A) | Greedy grouping | [C++](codeforces/cpp/A_Team_Olympiad.cpp) |
+| [758A. Holiday Of Equality](https://codeforces.com/problemset/problem/758/A) | Array maximum and summation | [C++](codeforces/cpp/A_Holiday_Of_Equality.cpp) |
 | [808A. Lucky Year](https://codeforces.com/problemset/problem/808/A) | Place value | [C++](codeforces/cpp/A_Lucky_Year.cpp) |
 | [1030A. In Search of an Easy Problem](https://codeforces.com/problemset/problem/1030/A) | Input scanning | [C++](codeforces/cpp/A_In_Search_of_an_Easy_Problem.cpp) |
+| [1269A. Equation](https://codeforces.com/problemset/problem/1269/A) | Constructive arithmetic | [C++](codeforces/cpp/A_Equation.cpp) |
 | [Assiut Sheet 2 C. Even, Odd, Positive and Negative](https://codeforces.com/group/MWSDmqGsZm/contest/219432/problem/C) | Counting | [C++](codeforces/cpp/C_Even_Odd_Positive_and_Negative.cpp) |
 | [Assiut Sheet 2 H. One Prime](https://codeforces.com/group/MWSDmqGsZm/contest/219432/problem/H) | Primality | [C++](codeforces/cpp/H_One_Prime.cpp) |
 | [Assiut Sheet 2 K. Divisors](https://codeforces.com/group/MWSDmqGsZm/contest/219432/problem/K) | Divisibility | [C++](codeforces/cpp/K_Divisors.cpp) |
@@ -50,6 +54,9 @@ Some files are unfinished drafts or empty problem stubs. Their presence does not
 
 - AtCoder: [earlier Pasta draft](atcoder/drafts/Pasta.cpp)
 - Codeforces: [Politics](codeforces/cpp/A_Politics.cpp)
+- Codeforces: [1614B. Divan and a New Project](https://codeforces.com/problemset/problem/1614/B) ([C++ stub](codeforces/cpp/B_Divan_and_a_New_Project.cpp))
+- CSES: [1713. Counting Divisors](https://cses.fi/problemset/task/1713) ([C++ stub](cses/Counting_Divisors.cpp))
+- HackerRank: [Number Groups](https://www.hackerrank.com/challenges/number-groups/problem) ([C++ stub](hackerrank/Number_Groups.cpp))
 
 ## Running locally
 
