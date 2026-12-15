@@ -11,7 +11,7 @@ My competitive programming solutions, work in progress, and practice templates i
 | `leetcode/` | LeetCode solutions and generated problem stubs |
 | `atcoder/` | AtCoder practice |
 | `hackerearth/` | HackerEarth practice |
-| `hackerrank/` | HackerRank practice and drafts |
+| `hackerrank/` | HackerRank solutions and scaffolds in `drafts/` |
 | `practice/` | General exercises and experiments |
 | `practice/drafts/` | Older, distinct drafts retained alongside newer versions |
 | `practice/starters/io/` | Input/output templates and sample inputs; see its README |
@@ -28,6 +28,7 @@ Some files are unfinished drafts or empty problem stubs. Their presence does not
 | [ABC241 B. Pasta](https://atcoder.jp/contests/abc241/tasks/abc241_b) | Frequency counting | [C++](atcoder/Pasta.cpp) |
 | [ABC242 B. Minimize Ordering](https://atcoder.jp/contests/abc242/tasks/abc242_b) | String sorting | [C++](atcoder/Minimize_Ordering.cpp) |
 | [ABC244 B. Go Straight and Turn Right](https://atcoder.jp/contests/abc244/tasks/abc244_b) | Simulation | [C++](atcoder/Go_Straight_and_Turn_Right.cpp) |
+| [ABC251 B. At Most 3 (Judge ver.)](https://atcoder.jp/contests/abc251/tasks/abc251_b) | Enumeration and distinct sums | [C++](atcoder/At_Most_3_Judge_ver.cpp) |
 
 ### Codeforces
 
@@ -50,13 +51,20 @@ Some files are unfinished drafts or empty problem stubs. Their presence does not
 | --- | --- | --- |
 | Pattern | Pattern printing | [C++](hackerearth/Pattern.cpp) |
 
+### HackerRank
+
+| Problem | Topic | Source |
+| --- | --- | --- |
+| [Number Groups](https://www.hackerrank.com/challenges/number-groups/problem) | Arithmetic series | [C++](hackerrank/Number_Groups.cpp) |
+
 ### Drafts
 
 - AtCoder: [earlier Pasta draft](atcoder/drafts/Pasta.cpp)
 - Codeforces: [Politics](codeforces/cpp/A_Politics.cpp)
+- Codeforces: [1509B. TMT Document](https://codeforces.com/problemset/problem/1509/B) ([C++ stub](codeforces/cpp/B_TMT_Document.cpp))
 - Codeforces: [1614B. Divan and a New Project](https://codeforces.com/problemset/problem/1614/B) ([C++ stub](codeforces/cpp/B_Divan_and_a_New_Project.cpp))
 - CSES: [1713. Counting Divisors](https://cses.fi/problemset/task/1713) ([C++ stub](cses/Counting_Divisors.cpp))
-- HackerRank: [Number Groups](https://www.hackerrank.com/challenges/number-groups/problem) ([C++ stub](hackerrank/Number_Groups.cpp))
+- HackerRank: [Number Groups](https://www.hackerrank.com/challenges/number-groups/problem) ([earlier C++ scaffold](hackerrank/drafts/Number_Groups.cpp))
 
 ## Running locally
 
